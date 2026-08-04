@@ -1,0 +1,5 @@
+# Optional development tooling. The release script does not install packages automatically.
+pytest>=8.0
+genlayer-test>=0.16.0
+genvm-linter>=0.1.0
+cryptography>=42.0
