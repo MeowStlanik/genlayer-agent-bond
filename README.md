@@ -55,5 +55,5 @@ The script tests, deploys to Bradbury, records evidence, creates or updates the 
 
 - Contract: https://explorer-bradbury.genlayer.com/address/0x3dFE1f9e0b61e254bBa6351c797bb01D4CB71cAd
 - Deployment: https://explorer-bradbury.genlayer.com/tx/0x15a1a504d151a658161510a57d4a95c6af0f13b328b0c479172b321fee454681
-- Immutable source: PENDING_SOURCE_URL
+- Immutable source: https://github.com/MeowStlanik/genlayer-agent-bond/blob/87d3ea84b26b5304b0ba5a628d84c2d37c921cea/contracts/agent_bond.py
 - Source SHA-256: da310aae4bb2d833abe5d144de22bd61a4ca2f65a023a41877b90b9649f2ad96
